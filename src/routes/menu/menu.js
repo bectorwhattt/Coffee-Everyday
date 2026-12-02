@@ -11,16 +11,16 @@ const MENU = {
     },
     favoriteSubtitle: "Our most loved coffee, all in one place.",
     favorites: [
-      { name: "Salted Caramel", price: 170, image: "images/salted-caramel.jpg" },
-      { name: "Caramel Macchiato", price: 150, image: "images/caramel-macchiato.jpg" },
-      { name: "Biscoffee", price: 120, image: "images/biscoffee.jpg" },
-      { name: "C.E. Barista Blend", price: 200, image: "images/barista-blend.jpg" },
+      { name: "Salted Caramel", price: 170, image: IMG + "signature_choco.png" },
+      { name: "Caramel Macchiato", price: 150, image: IMG + "CoffeeUlit.png" },
+      { name: "Biscoffee", price: 120, image: IMG + "Milkshake.png" },
+      { name: "C.E. Barista Blend", price: 200, image: IMG + "SodaPop.png" },
     ],
     sections: [
       {
         title: "Coffee Classics",
         tag: "Hot 12oz / Iced 16oz",
-        image: "images/coffee-classics.png",
+        image: IMG + "Cawfee.png",
         items: [
           ["Americano", 120], ["Cafe Latte", 150], ["Cappuccino", 150], ["French Vanilla", 170],
           ["Salted Caramel", 170], ["Spanish Latte", 180], ["Caramel Macchiato", 180], ["Cafe Mocha", 180],
@@ -30,7 +30,7 @@ const MENU = {
       {
         title: "Coffee Specials",
         tag: "Iced only / 16oz",
-        image: "images/coffee-specials.png",
+        image: IMG + "Cawfee.png",
         items: [
           ["Coffee Jelly", 180], ["Dirty Matcha", 200], ["Brown Sugar Brulee", 190], ["Toffeedamia", 190],
           ["Roasted Almondamia", 190], ["Biscoffee", 200], ["Oreo Matcha", 200], ["C.E. Barista Blend", 220],
@@ -61,16 +61,16 @@ const MENU = {
     },
     favoriteSubtitle: "Our most loved drinks, all in one place.",
     favorites: [
-      { name: "Matcha Latte", price: 170, image: "images/matcha-latte.jpg" },
-      { name: "Mocha Frappe", price: 150, image: "images/mocha-frappe.jpg" },
-      { name: "Milky Strawberry", price: 120, image: "images/milky-strawberry.jpg" },
-      { name: "Seasalt Frappe", price: 200, image: "images/seasalt-frappe.jpg" },
+      { name: "Matcha Latte", price: 170, image: IMG + "signature_choco.png" },
+      { name: "Mocha Frappe", price: 150, image: IMG + "CoffeeUlit.png" },
+      { name: "Milky Strawberry", price: 120, image: IMG + "Milkshake.png" },
+      { name: "Seasalt Frappe", price: 200, image: IMG + "SodaPop.png" },
     ],
     sections: [
       {
         title: "Non-coffee, milk-based",
         tag: "Hot 12oz / Iced 16oz",
-        image: "images/milk-based.png",
+        image: IMG + "Cawfee.png",
         items: [
           ["Signature Choco", 150], ["Milky Strawberry", 150], ["Dark Chocolate", 150], ["Matcha Latte", 170],
           ["Berry Matcha", 190], ["Oreo Milk", 150], ["Nutella Latte", 150], ["Biscoff Latte", 150],
@@ -78,7 +78,7 @@ const MENU = {
       },
       {
         title: "Frappes & Milkshakes",
-        image: "images/frappes.png",
+        image: IMG + "Cawfee.png",
         items: [
           ["Vanilla Milkshake", 170], ["Strawberries & Cream", 170], ["Oreos & Cream", 170], ["Biscoff Frappe", 180],
           ["Oreo Matcha", 200], ["Matcha Frappe", 190], ["Dark Mocha Frappe", 190], ["Java Chip Frappe", 190],
@@ -87,7 +87,7 @@ const MENU = {
       },
       {
         title: "Soda Pop Series",
-        image: "images/soda-pop.png",
+        image: IMG + "Cawfee.png",
         items: [["Strawberry Fizz", 100], ["Blue Lemonade", 100], ["Mango Yakult Tea", 100]],
       },
     ],
@@ -107,10 +107,10 @@ const MENU = {
     },
     favoriteSubtitle: "Our most loved bakes, in one place.",
     favorites: [
-      { name: "Choco Chip Cookies", price: 90, image: "images/choco-chip-cookies.jpg" },
-      { name: "Butter Croissant", price: 70, image: "images/butter-croissant.jpg" },
-      { name: "Spam Sandwich", price: 170, image: "images/spam-sandwich.jpg" },
-      { name: "Carbonara Buldak", price: 160, image: "images/carbonara-buldak.jpg" },
+      { name: "Choco Chip Cookies", price: 90, image: IMG + "signature_choco.png" },
+      { name: "Butter Croissant", price: 70, image: IMG + "CoffeeUlit.png" },
+      { name: "Spam Sandwich", price: 170, image: IMG + "Milkshake.png" },
+      { name: "Carbonara Buldak", price: 160, image: IMG + "SodaPop.png" },
     ],
     sections: [
       {
@@ -148,10 +148,10 @@ const MENU = {
     },
     favoriteSubtitle: "Our most loved snacks and meals, all in one place.",
     favorites: [
-      { name: "French Fries", price: 90, image: "images/french-fries.jpg" },
-      { name: "Chicken Tenders", price: 160, image: "images/chicken-tenders.jpg" },
-      { name: "Allday Spam Rice", price: 180, image: "images/spam-rice.jpg" },
-      { name: "Sausage Delight", price: "160 - 200", image: "images/sausage-delight.jpg" },
+      { name: "French Fries", price: 90, image: IMG + "signature_choco.png" },
+      { name: "Chicken Tenders", price: 160, image: IMG + "CoffeeUlit.png" },
+      { name: "Allday Spam Rice", price: 180, image: IMG + "Milkshake.png" },
+      { name: "Sausage Delight", price: "160 - 200", image: IMG + "SodaPop.png" },
     ],
     sections: [
       {
